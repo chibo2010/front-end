@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>document</title>
+</head>
+<body>
+
+  <label></label>
+  <input id="n1">
+
+  <label></label>
+  <input id="n2">
+
+  <label></label>
+  <input id="n3">
+
+  <label></label>
+  <input id="n4">
+
+  <button onclick="ih()">Олох</button>
+
+  <p id="result"></p>
+
+  <script>
+    function ih() {
+      let a = (document.getElementById('n1').value);
+      let b = (document.getElementById('n2').value);
+      let c = (document.getElementById('n3').value);
+      let d = (document.getElementById('n4').value);
+
+      let min;
+      if(a < b && a < c && a < d){
+        let min = a;
+        document.getElementById('result').innerHTML = min;
+      }
+      else if(b < c && b < d && b < a){
+        let min = b;
+        document.getElementById('result').innerHTML = min;
+      }
+      else if(c < d && c < b && c < a){
+        let min = c;
+        document.getElementById('result').innerHTML = min;
+      }
+      else if(d < c && d < b && d < a){
+        let min = d;
+        document.getElementById('result').innerHTML = min;
+      }
+      
+    }
+  </script>
+</body>
+</html>
